@@ -1,0 +1,25 @@
+{
+  "name": "Minimalist",
+  "author": "neo-zero23",
+  "version": "1.0",
+  "buttons": {
+    "close": {
+      "normal": "titlebutton-close.svg",
+      "hover": "titlebutton-close-hover.svg",
+      "active": "titlebutton-close-active.svg"
+    },
+    "minimize": {
+      "normal": "titlebutton-minimize.svg",
+      "hover": "titlebutton-minimize-hover.svg",
+      "active": "titlebutton-minimize-active.svg"
+    },
+    "maximize": {
+      "normal": "titlebutton-maximize.svg",
+      "hover": "titlebutton-maximize-hover.svg",
+      "active": "titlebutton-maximize-active.svg"
+    },
+    "windowize": {
+      "normal": "titlebutton-windowize.svg"
+    }
+  }
+}
