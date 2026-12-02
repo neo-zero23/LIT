@@ -1,0 +1,21 @@
+[
+  {
+    "id": "minimalist",
+    "name": "Minimalist",
+    "version": 1,
+    "sha256": "<sha256-del-manifest>",
+    "files": [
+      "manifest.json",
+      "titlebutton-close.svg",
+      "titlebutton-close-hover.svg",
+      "titlebutton-close-active.svg",
+      "titlebutton-minimize.svg",
+      "titlebutton-minimize-hover.svg",
+      "titlebutton-minimize-active.svg",
+      "titlebutton-maximize.svg",
+      "titlebutton-maximize-hover.svg",
+      "titlebutton-maximize-active.svg",
+      "titlebutton-windowize.svg"
+    ]
+  }
+]
