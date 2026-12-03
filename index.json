@@ -17,5 +17,81 @@
       "titlebutton-maximize-active.svg",
       "titlebutton-windowize.svg"
     ]
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "version": 1,
+    "sha256": "",
+    "files": [
+      "manifest.json",
+      "titlebutton-close.svg",
+      "titlebutton-close-active.svg",
+      "titlebutton-close-hover.svg",
+      "titlebutton-maximize.svg",
+      "titlebutton-maximize-active.svg",
+      "titlebutton-maximize-hover.svg",
+      "titlebutton-minimize.svg",
+      "titlebutton-minimize-active.svg",
+      "titlebutton-minimize-hover.svg",
+      "titlebutton-windowize.svg"
+    ]
+  },
+  {
+    "id": "retro",
+    "name": "Retro",
+    "version": 1,
+    "sha256": "",
+    "files": [
+      "manifest.json",
+      "titlebutton-close.svg",
+      "titlebutton-close-active.svg",
+      "titlebutton-close-hover.svg",
+      "titlebutton-maximize.svg",
+      "titlebutton-maximize-active.svg",
+      "titlebutton-maximize-hover.svg",
+      "titlebutton-minimize.svg",
+      "titlebutton-minimize-active.svg",
+      "titlebutton-minimize-hover.svg",
+      "titlebutton-windowize.svg"
+    ]
+  },
+  {
+    "id": "gradient",
+    "name": "Gradient",
+    "version": 1,
+    "sha256": "",
+    "files": [
+      "manifest.json",
+      "titlebutton-close.svg",
+      "titlebutton-close-active.svg",
+      "titlebutton-close-hover.svg",
+      "titlebutton-maximize.svg",
+      "titlebutton-maximize-active.svg",
+      "titlebutton-maximize-hover.svg",
+      "titlebutton-minimize.svg",
+      "titlebutton-minimize-active.svg",
+      "titlebutton-minimize-hover.svg",
+      "titlebutton-windowize.svg"
+    ]
+  },
+  {
+    "id": "windows",
+    "name": "Windows",
+    "version": 1,
+    "sha256": "",
+    "files": [
+      "manifest.json",
+      "titlebutton-close.svg",
+      "titlebutton-close-active.svg",
+      "titlebutton-close-hover.svg",
+      "titlebutton-maximize.svg",
+      "titlebutton-maximize-active.svg",
+      "titlebutton-maximize-hover.svg",
+      "titlebutton-minimize.svg",
+      "titlebutton-minimize-active.svg",
+      "titlebutton-minimize-hover.svg",
+      "titlebutton-windowize.svg"
+    ]
   }
 ]
