@@ -76,8 +76,8 @@
     ]
   },
   {
-    "id": "windows",
-    "name": "Windows",
+    "id": "square",
+    "name": "Square",
     "version": 1,
     "sha256": "",
     "files": [
